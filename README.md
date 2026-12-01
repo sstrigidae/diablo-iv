@@ -34,4 +34,4 @@ gcc main.c monster.o player.o output.o const.o -o main
 
 ## Authors
 
-[Denys Shcherba](https://github.com/sstrigidae) and Ivan Osadtsiv.
+[Denys Shcherba](https://github.com/sstrigidae) and [Ivan Osadtsiv](https://github.com/noyorez).
